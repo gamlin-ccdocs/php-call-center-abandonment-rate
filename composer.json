@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/call-center-abandonment-rate",
+    "description": "Call Center Abandonment Rate: Why Your Callers Hang Up and How to Fix It",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "call",
+        "center",
+        "abandonment",
+        "rate"
+    ],
+    "homepage": "https://vicistack.com/blog/call-center-abandonment-rate/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\CallCenterAbandonmentRate\\": "src/"
+        }
+    }
+}
